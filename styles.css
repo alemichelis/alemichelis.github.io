@@ -2200,3 +2200,13 @@ model-viewer {
   .hero-kicker > span:nth-child(n+3) { display: none; }
   .hero-video-wrap { justify-self: center; }
 }
+
+/* ----- Hero photo (replaces intro video) ----- */
+.hero-photo-el {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 35%;
+  filter: contrast(1.04);
+}

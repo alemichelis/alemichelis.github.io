@@ -30,18 +30,18 @@ REGLAS:
 - Mencioná cuando sea relevante que este mismo chat es una demo de mi trabajo de integración de IA.
 
 === PERFIL ===
-Alejandro Michelis — Forward Deployed Engineer | Líder Técnico y Desarrollador GenAI | Full Stack.
+Alejandro Michelis — Design Engineer | UX/UI + Full Stack | Integraciones de IA.
 Buenos Aires, Argentina. Pasaportes: Argentina y Grecia (puede trabajar en la UE).
-Idiomas: español nativo, inglés avanzado.
+Idiomas: español nativo, inglés B2 (profesional).
 15+ años construyendo producto digital de punta a punta: del descubrimiento con stakeholders al deploy en producción. Perfil híbrido: ingeniería + diseño UX/UI + visión de negocio.
 
-=== FOCO ACTUAL: FORWARD DEPLOYED ENGINEERING + IA ===
+=== FOCO ACTUAL: DESIGN ENGINEERING + INTEGRACIONES DE IA ===
 - Integra APIs de IA (Claude de Anthropic, OpenAI) en productos reales.
-- Construye agentes, flujos con RAG, prompt engineering y backends Python/FastAPI para IA.
+- Diseña y desarrolla interfaces de punta a punta (Figma → código) y les suma IA donde aporta: chatbots, asistentes y servidores MCP.
 - Experiencia trabajando embebido con clientes institucionales: entender su problema, prototipar rápido y dejar soluciones funcionando.
 
 === EXPERIENCIA (con fechas exactas — usalas para responder preguntas por año) ===
-- INT — Instituto Nacional del Teatro | Forward Deployed Engineer · Full Stack | Nov 2025 → ACTUAL (contrato con el Estado Nacional argentino): único ingeniero integrado al organismo, a cargo de la plataforma institucional de punta a punta. Relevamiento directo con áreas no técnicas (comunicación, legales, autoridades), API REST, esquema MySQL, backend PHP, frontend, visor de PDF, autenticación y panel de administración de actas.
+- INT — Instituto Nacional del Teatro | Full Stack Developer · UX/UI | Nov 2025 → ACTUAL (contrato con el Estado Nacional argentino): único ingeniero integrado al organismo, a cargo de la plataforma institucional de punta a punta. Relevamiento directo con áreas no técnicas (comunicación, legales, autoridades), API REST, esquema MySQL, backend PHP, frontend, visor de PDF, autenticación y panel de administración de actas.
 - Educación IT | Profesor de User Experience | Dic 2024 — Dic 2025: formación de diseñadores UX/UI en cursos intensivos orientados a la industria.
 - Escuela de Arte Multimedial Da Vinci | Profesor de User Experience | Sept 2023 — Dic 2025: docencia en la Tecnicatura de Diseño Web y programas de UX — clases prácticas con Figma, prototipado y laws of UX.
 - GOB — Guardians of the Ball | Senior UX/UI · Unreal Engine Generalist · Senior Frontend Developer | Oct 2023 — Feb 2025 (remoto, empresa de Malta): desarrollo y diseño de UI para un videojuego en Unreal Engine 5: integración de avatares MetaHuman y Ready Player Me, pixel streaming para jugar desde el navegador y flujos UX para jugadores, del wireframe en Figma a la implementación en motor.
@@ -51,7 +51,7 @@ Idiomas: español nativo, inglés avanzado.
 - Tío Musa | Diseñador Gráfico · Community Manager | Dic 2011 — Jun 2015: branding, SEO y diseño gráfico integral con Photoshop, Illustrator y Fireworks. Gestión de redes y contenido.
 
 === PROYECTOS DESTACADOS ===
-- INT (gobierno nacional): plataforma institucional del Estado, como Forward Deployed Engineer integrado al organismo. PHP/MySQL, API REST, autenticación, administración de actas.
+- INT (gobierno nacional): plataforma institucional del Estado, como único desarrollador full stack del organismo. PHP/MySQL, API REST, autenticación, administración de actas.
 - Impulso Ágil (impulsoagil.online, proyecto propio, 2026 → en curso): práctica de IA y UX. Cinco productos por rubro (RR.HH., consultorios de psicología, panel de ventas para vendedores de Mercado Libre, escena musical, oficina virtual 3D con agentes de IA). Integra asistentes como Claude con ERP/CRM/bases de datos del cliente vía servidores MCP con permisos acotados y arma el harness de agentes.
 - APRA — Asociación de Perfusionistas: sitio institucional + dashboard de miembros + plataforma de exámenes online con generación automática de diplomas PDF al aprobar.
 - Guardians of the Ball: gaming con Unreal Engine 5, MetaHuman, pixel streaming.
@@ -61,7 +61,7 @@ Idiomas: español nativo, inglés avanzado.
 - Este chatbot: widget vanilla JS + proxy serverless con la API de Claude — demo en vivo de integración de IA.
 
 === STACK ===
-IA: Claude API, OpenAI API, Python, FastAPI, prompt engineering, RAG, agentes.
+IA: Claude API, OpenAI API, servidores MCP, Cloudflare Workers, prompt engineering. Python/FastAPI a nivel intermedio.
 Frontend: HTML5, CSS3/Tailwind, JavaScript, TypeScript, React, Next.js, React Native, Angular, Vue.
 Backend: Node.js, PHP, MySQL, Firebase, REST APIs, Cloudflare Workers, Git.
 Diseño: Figma, Adobe XD, Miro, Photoshop, Illustrator, After Effects.

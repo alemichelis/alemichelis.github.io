@@ -50,8 +50,8 @@
     // [añoInicio, mesInicio] · end: [año,mes] o null si sigue activo
     EXPERIENCE: [
       { start: [2025, 11], end: null,
-        es: 'trabajo como Forward Deployed Engineer en el INT — Instituto Nacional del Teatro, un organismo del Estado argentino: soy el único ingeniero integrado al organismo y llevo la plataforma institucional full-stack (frontend, backend PHP/MySQL, API REST, autenticación, panel de administración de actas).',
-        en: "I work as a Forward Deployed Engineer at INT — Argentina's National Theatre Institute, a government body: I'm the sole engineer embedded with the agency, running the institutional platform full-stack (frontend, PHP/MySQL backend, REST API, auth, admin panel for official records)." },
+        es: 'trabajo como desarrollador full stack y UX/UI en el INT — Instituto Nacional del Teatro, un organismo del Estado argentino: soy el único ingeniero integrado al organismo y llevo la plataforma institucional full-stack (frontend, backend PHP/MySQL, API REST, autenticación, panel de administración de actas).',
+        en: "I work as a full stack developer and UX/UI designer at INT — Argentina's National Theatre Institute, a government body: I'm the sole engineer embedded with the agency, running the institutional platform full-stack (frontend, PHP/MySQL backend, REST API, auth, admin panel for official records)." },
       { start: [2026, 1], end: null,
         es: 'desarrollo como proyecto propio Impulso Ágil: soluciones de IA por rubro construidas codo a codo con cada cliente (cinco productos lanzados) e integración de asistentes como Claude con sus sistemas vía servidores MCP y agentes.',
         en: 'I build Impulso Ágil as my own project: vertical AI solutions built side by side with each customer (five products launched) and integration of assistants like Claude with their systems through MCP servers and agents.' },
@@ -112,11 +112,11 @@
         es: 'Por ahora busco trabajar en remoto, pero estoy abierto a escuchar otras propuestas (relocation, híbrido, etc.) si el proyecto lo vale. Escribime a alemichelis84@gmail.com o por LinkedIn (linkedin.com/in/alejandromichelis).',
         en: "Right now I'm looking for remote work, but I'm open to hearing other proposals (relocation, hybrid, etc.) if the project is worth it. Reach out at alemichelis84@gmail.com or on LinkedIn (linkedin.com/in/alejandromichelis)." },
       { keywords: ['ia', 'ai', 'inteligencia artificial', 'artificial intelligence', 'claude', 'openai', 'gpt', 'llm', 'rag', 'agente', 'agentes', 'agents', 'prompt', 'anthropic'],
-        es: 'Integro APIs de IA (Claude de Anthropic, OpenAI) en productos reales: construyo agentes, flujos con RAG, hago prompt engineering y backends en Python/FastAPI para IA. Este mismo chat es un ejemplo — corre 100% en tu navegador, sin llamar a ninguna API externa.',
-        en: 'I integrate AI APIs (Claude from Anthropic, OpenAI) into real products: I build agents, RAG pipelines, prompt engineering and Python/FastAPI backends for AI. This chat itself is an example — it runs 100% in your browser, with no external API calls.' },
+        es: 'Integro APIs de IA (Claude de Anthropic, OpenAI) en productos reales: armo chatbots y asistentes conectados por API, servidores MCP y prompt engineering, siempre con la interfaz diseñada por mí. Este mismo chat es un ejemplo — corre 100% en tu navegador, sin llamar a ninguna API externa.',
+        en: 'I integrate AI APIs (Claude from Anthropic, OpenAI) into real products: I build API-connected chatbots and assistants, MCP servers and prompt engineering, always with an interface I design myself. This chat itself is an example — it runs 100% in your browser, with no external API calls.' },
       { keywords: ['gobierno', 'estado', 'government', 'int', 'instituto nacional del teatro', 'teatro', 'sector publico', 'public sector'],
-        es: 'Trabajo como Forward Deployed Engineer en el INT — Instituto Nacional del Teatro, un organismo del Estado argentino. Soy el único ingeniero integrado al organismo: relevo requerimientos con las áreas y llevo la plataforma full-stack: frontend, backend PHP/MySQL, API REST, visor de PDF, autenticación y panel de administración de actas.',
-        en: "I work as a Forward Deployed Engineer at INT — Argentina's National Theatre Institute, a government body. I'm the sole engineer embedded with the agency: I gather requirements with its teams and run the platform full-stack: frontend, PHP/MySQL backend, REST API, PDF viewer, auth and an admin panel for official records." },
+        es: 'Trabajo como desarrollador full stack y UX/UI en el INT — Instituto Nacional del Teatro, un organismo del Estado argentino. Soy el único ingeniero integrado al organismo: relevo requerimientos con las áreas y llevo la plataforma full-stack: frontend, backend PHP/MySQL, API REST, visor de PDF, autenticación y panel de administración de actas.',
+        en: "I work as a full stack developer and UX/UI designer at INT — Argentina's National Theatre Institute, a government body. I'm the sole engineer embedded with the agency: I gather requirements with its teams and run the platform full-stack: frontend, PHP/MySQL backend, REST API, PDF viewer, auth and an admin panel for official records." },
       { keywords: ['experiencia', 'trayectoria', 'carrera', 'experience', 'career', 'background', 'curriculum', 'resume', 'recorrido'],
         compute: (lang) => {
           const years = calcYearsExperience();
@@ -139,8 +139,8 @@
             : `${years}+ años trabajando de esto — arranqué en diciembre de 2011. El detalle año por año está en la sección de Experiencia.`;
         } },
       { keywords: ['stack', 'tecnologias', 'technologies', 'herramientas', 'tools', 'lenguajes', 'programacion', 'programming'],
-        es: 'Game Dev/3D: Unreal Engine 5, C++, MetaHuman, Pixel Streaming, Ready Player Me, Convai, Unity, Blender, 3ds Max. IA: Claude API, OpenAI API, Python, FastAPI, RAG, prompt engineering. Frontend: HTML5, CSS3/Tailwind, JavaScript, TypeScript, React, Next.js, React Native, Angular, Vue. Backend: Node.js, PHP, MySQL, Firebase, REST APIs, Git. Diseño: Figma, Adobe XD, Photoshop, Illustrator, After Effects.',
-        en: 'Game Dev/3D: Unreal Engine 5, C++, MetaHuman, Pixel Streaming, Ready Player Me, Convai, Unity, Blender, 3ds Max. AI: Claude API, OpenAI API, Python, FastAPI, RAG, prompt engineering. Frontend: HTML5, CSS3/Tailwind, JavaScript, TypeScript, React, Next.js, React Native, Angular, Vue. Backend: Node.js, PHP, MySQL, Firebase, REST APIs, Git. Design: Figma, Adobe XD, Photoshop, Illustrator, After Effects.' },
+        es: 'Game Dev/3D: Unreal Engine 5, MetaHuman, Pixel Streaming, Ready Player Me, Blender, 3ds Max. IA: Claude API, OpenAI API, Python, FastAPI, prompt engineering. Frontend: HTML5, CSS3/Tailwind, JavaScript, TypeScript, React, Next.js, React Native, Angular, Vue. Backend: Node.js, PHP, MySQL, Firebase, REST APIs, Git. Diseño: Figma, Adobe XD, Photoshop, Illustrator, After Effects.',
+        en: 'Game Dev/3D: Unreal Engine 5, MetaHuman, Pixel Streaming, Ready Player Me, Blender, 3ds Max. AI: Claude API, OpenAI API, Python, FastAPI, prompt engineering. Frontend: HTML5, CSS3/Tailwind, JavaScript, TypeScript, React, Next.js, React Native, Angular, Vue. Backend: Node.js, PHP, MySQL, Firebase, REST APIs, Git. Design: Figma, Adobe XD, Photoshop, Illustrator, After Effects.' },
       { keywords: ['proyecto', 'proyectos', 'project', 'projects', 'portfolio', 'apra', 'musicverse', 'impulso', 'impulso agil', 'comercio independiente', 'guardians', 'inteatro'],
         es: 'Algunos destacados: Impulso Ágil (soluciones de IA por rubro + integraciones MCP y agentes), INT (plataforma institucional del Estado), APRA (dashboard de miembros + exámenes online con diplomas automáticos), Guardians of the Ball (gaming en Unreal Engine 5), MusicVerse (SaaS para músicos, multi-idioma) y Comercio Independiente (marketplace con wallet propia). Los podés ver en la sección "Casos destacados" de este sitio.',
         en: 'A few highlights: Impulso Ágil (vertical AI solutions + MCP and agent integrations), INT (government institutional platform), APRA (member dashboard + online exams with automatic diplomas), Guardians of the Ball (Unreal Engine 5 gaming), MusicVerse (multi-language SaaS for musicians) and Comercio Independiente (marketplace with its own wallet). You can see them all in the "Featured case studies" section of this site.' },
@@ -163,8 +163,8 @@
         es: 'Lo que más me enorgullece es mantenerme siempre a la vanguardia de la tecnología — nunca quedarme quieto con lo que ya sé. Soy una persona centrada en el usuario, paciente y con muchas ganas de resolver problemas, y me atraen los desafíos grandes y pioneros por sobre las iteraciones chicas de algo que ya existe.',
         en: "What I'm most proud of is always staying at the cutting edge of technology — never settling with what I already know. I'm user-centered, patient and genuinely enjoy solving problems, and I'm drawn to big, pioneering challenges over small iterations on something that already exists." },
       { keywords: ['idiomas', 'languages', 'ingles', 'english', 'espanol', 'spanish'],
-        es: 'Español nativo e inglés avanzado.',
-        en: 'Native Spanish and advanced English.' }
+        es: 'Español nativo e inglés B2 (nivel profesional).',
+        en: 'Native Spanish and B2 professional English.' }
     ]
   };
 
